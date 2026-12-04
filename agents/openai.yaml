@@ -1,0 +1,4 @@
+interface:
+  display_name: "复古漫画静帧与动画"
+  short_description: "制作富有叙事感的复古编辑插画、照片转绘和二维动画分镜"
+  default_prompt: "用 $retro-editorial-motion 把我的点子做成一张原创静帧，或输出可直接用于生成的动画分镜。"
